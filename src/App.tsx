@@ -188,7 +188,7 @@ function App() {
             <p className="eyebrow eyebrow-light"><span className="eyebrow-line" /> 05 / Contact</p>
             <h2>Let’s make the<br /><em>next step count.</em></h2>
             <p className="contact-lede">Have an opportunity, a project, or a conversation in mind? I’d be glad to hear from you.</p>
-            <a className="contact-email" href="mailto:manikanta882398@gmail.com">manikanta882398@gmail.com <ArrowUpRight size={23} /></a>
+            <a className="contact-email" href="mailto:manikanta882938@gmail.com">manikanta882938@gmail.com <ArrowUpRight size={23} /></a>
             <div className="contact-details"><a href="tel:+918688293834"><Phone size={16} /> +91 8688293834</a><span><MapPin size={16} /> Kakinada, India</span></div>
           </div>
         </section>
