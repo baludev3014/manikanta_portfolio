@@ -97,7 +97,7 @@ function App() {
             <p className="hero-lede">I’m Manikanta — a BCA graduate with a practical mindset for transportation operations, data tracking, documentation, and cloud technologies.</p>
             <div className="hero-actions">
               <a className="button button-primary" href="#experience">Explore my work <ArrowUpRight size={16} /></a>
-              <a className="button button-quiet" href="/ANUSURI_MANIKANTA_Amazon_Transportations_Resume_08-08-2026.pdf" download>Download résumé <Download size={16} /></a>
+              <a className="button button-quiet" href="./resume.pdf" download="Manikanta_Anusuri_Resume.pdf">Download résumé <Download size={16} /></a>
             </div>
             <div className="hero-contact-row">
               <a href="mailto:manikanta882398@gmail.com"><Mail size={15} /> manikanta882398@gmail.com</a>
